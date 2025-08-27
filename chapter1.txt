@@ -1,1 +1,2 @@
-Ceci est le premier chapitre de mon livre
+Ceci est le tout premier chapitre de mon super livre.
+Je vais devoir lui donner un titre.
